@@ -8,10 +8,8 @@ Building LLM applications, RAG pipelines, and computer vision systems. BSc Compu
 
 ## Projects
 - **Autonomous Drone Control**: BSc thesis, real-time drone control using computer vision and a Tello drone
-- **MedExplain AI**: medical report analysis with LLMs, in 7 languages
 - **AI PDF Q&A**: RAG app for asking questions about any PDF
 - **Web Research Agent**: LLaMA 3 powered search and summarization
 - **ASL Interpreter**: real-time sign language detection with MediaPipe
-- **Motion Mirror**: real-time full-body motion mirroring with MediaPipe Holistic
 
 [Portfolio](https://rahim-adnan.github.io) · [LinkedIn](https://linkedin.com/in/adnan-rahim-565b90319)
